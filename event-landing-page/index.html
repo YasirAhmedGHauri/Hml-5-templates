@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Conference 2024 - The Future of Technology</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-gradient-to-br from-gray-50 to-red-50 font-['Poppins']">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md border-b border-gray-200/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0">
+                    <h1 class="text-2xl font-bold bg-gradient-to-r from-red-600 to-orange-600 bg-clip-text text-transparent">
+                        TechConf 2024
+                    </h1>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#home" class="nav-link">Home</a>
+                        <a href="#about" class="nav-link">About</a>
+                        <a href="#speakers" class="nav-link">Speakers</a>
+                        <a href="#schedule" class="nav-link">Schedule</a>
+                        <a href="#tickets" class="nav-link">Tickets</a>
+                        <a href="#contact" class="nav-link">Contact</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button class="mobile-menu-btn">
+                        <i class="fas fa-bars text-gray-700"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-red-100/50 to-orange-100/50"></div>
+        <div class="absolute top-20 left-10 w-72 h-72 bg-red-300 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob"></div>
+        <div class="absolute top-40 right-10 w-72 h-72 bg-orange-300 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-2000"></div>
+        <div class="absolute -bottom-8 left-20 w-72 h-72 bg-pink-300 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-4000"></div>
+        
+        <div class="relative z-10 text-center max-w-4xl mx-auto px-4">
+            <div class="mb-8">
+                <span class="inline-block px-4 py-2 bg-red-100 text-red-800 rounded-full text-sm font-medium mb-4 animate-fade-in">
+                    December 15, 2024 • San Francisco
+                </span>
+            </div>
+            <h1 class="text-5xl md:text-7xl font-bold mb-6">
+                <span class="bg-gradient-to-r from-red-600 via-orange-600 to-red-600 bg-clip-text text-transparent">
+                    Tech Conference
+                </span>
+                <br>
+                <span class="text-gray-800">2024</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-600 mb-8 max-w-2xl mx-auto leading-relaxed">
+                Join industry leaders and innovators for the most anticipated tech event of the year. 
+                Discover the future of technology and connect with like-minded professionals.
+            </p>
+            
+            <!-- Countdown Timer -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8 max-w-2xl mx-auto">
+                <div class="countdown-item">
+                    <div id="countdown-days" class="countdown-number">00</div>
+                    <div class="countdown-label">Days</div>
+                </div>
+                <div class="countdown-item">
+                    <div id="countdown-hours" class="countdown-number">00</div>
+                    <div class="countdown-label">Hours</div>
+                </div>
+                <div class="countdown-item">
+                    <div id="countdown-minutes" class="countdown-number">00</div>
+                    <div class="countdown-label">Minutes</div>
+                </div>
+                <div class="countdown-item">
+                    <div id="countdown-seconds" class="countdown-number">00</div>
+                    <div class="countdown-label">Seconds</div>
+                </div>
+            </div>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#tickets" class="btn-primary">
+                    <i class="fas fa-ticket-alt mr-2"></i>
+                    Get Tickets
+                </a>
+                <a href="#about" class="btn-secondary">
+                    <i class="fas fa-play mr-2"></i>
+                    Watch Trailer
+                </a>
+            </div>
+            
+            <!-- Progress Bar -->
+            <div class="mt-8 max-w-md mx-auto">
+                <div class="flex justify-between text-sm text-gray-600 mb-2">
+                    <span>Tickets Sold</span>
+                    <span>75%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 0%"></div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <i class="fas fa-chevron-down text-gray-400 text-2xl"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                    About the Event
+                </h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-red-600 to-orange-600 mx-auto mb-6"></div>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Tech Conference 2024 brings together the brightest minds in technology for a day of 
+                    innovation, networking, and inspiration. Experience cutting-edge presentations, 
+                    hands-on workshops, and exclusive networking opportunities.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center p-8 bg-gradient-to-br from-red-50 to-orange-50 rounded-2xl">
+                    <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-users text-2xl text-red-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">1000+ Attendees</h3>
+                    <p class="text-gray-600">Join professionals from around the world</p>
+                </div>
+                
+                <div class="text-center p-8 bg-gradient-to-br from-orange-50 to-red-50 rounded-2xl">
+                    <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-microphone text-2xl text-orange-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">50+ Speakers</h3>
+                    <p class="text-gray-600">Industry experts and thought leaders</p>
+                </div>
+                
+                <div class="text-center p-8 bg-gradient-to-br from-red-50 to-orange-50 rounded-2xl">
+                    <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-clock text-2xl text-red-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">9 Hours</h3>
+                    <p class="text-gray-600">Full day of learning and networking</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Speakers Section -->
+    <section id="speakers" class="py-20 bg-gradient-to-br from-gray-50 to-red-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                    Featured Speakers
+                </h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-red-600 to-orange-600 mx-auto mb-6"></div>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Learn from industry leaders and innovators who are shaping the future of technology.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="speaker-card">
+                    <div class="speaker-image">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=500&fit=crop&crop=face" 
+                             alt="Dr. Sarah Johnson" class="w-full h-80 object-cover">
+                        <div class="speaker-overlay">
+                            <div class="speaker-social">
+                                <a href="#" class="speaker-social-link">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="#" class="speaker-social-link">
+                                    <i class="fab fa-linkedin"></i>
+                                </a>
+                                <a href="#" class="speaker-social-link">
+                                    <i class="fas fa-globe"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Dr. Sarah Johnson</h3>
+                        <p class="text-red-600 mb-3">AI Research Director, TechCorp</p>
+                        <p class="text-gray-600 text-sm">Leading expert in artificial intelligence and machine learning with over 15 years of experience.</p>
+                    </div>
+                </div>
+                
+                <div class="speaker-card">
+                    <div class="speaker-image">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=500&fit=crop&crop=face" 
+                             alt="Michael Chen" class="w-full h-80 object-cover">
+                        <div class="speaker-overlay">
+                            <div class="speaker-social">
+                                <a href="#" class="speaker-social-link">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="#" class="speaker-social-link">
+                                    <i class="fab fa-linkedin"></i>
+                                </a>
+                                <a href="#" class="speaker-social-link">
+                                    <i class="fas fa-globe"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Michael Chen</h3>
+                        <p class="text-red-600 mb-3">CTO, Innovation Labs</p>
+                        <p class="text-gray-600 text-sm">Technology visionary and serial entrepreneur with expertise in blockchain and fintech.</p>
+                    </div>
+                </div>
+                
+                <div class="speaker-card">
+                    <div class="speaker-image">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=400&h=500&fit=crop&crop=face" 
+                             alt="Emily Rodriguez" class="w-full h-80 object-cover">
+                        <div class="speaker-overlay">
+                            <div class="speaker-social">
+                                <a href="#" class="speaker-social-link">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="#" class="speaker-social-link">
+                                    <i class="fab fa-linkedin"></i>
+                                </a>
+                                <a href="#" class="speaker-social-link">
+                                    <i class="fas fa-globe"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Emily Rodriguez</h3>
+                        <p class="text-red-600 mb-3">VP of Engineering, CloudTech</p>
+                        <p class="text-gray-600 text-sm">Cloud computing expert and advocate for diversity in technology leadership.</p>
+                    </div>
+                </div>
+                
+                <div class="speaker-card">
+                    <div class="speaker-image">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=500&fit=crop&crop=face" 
+                             alt="David Kim" class="w-full h-80 object-cover">
+                        <div class="speaker-overlay">
+                            <div class="speaker-social">
+                                <a href="#" class="speaker-social-link">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="#" class="speaker-social-link">
+                                    <i class="fab fa-linkedin"></i>
+                                </a>
+                                <a href="#" class="speaker-social-link">
+                                    <i class="fas fa-globe"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">David Kim</h3>
+                        <p class="text-red-600 mb-3">Head of Product, DataFlow</p>
+                        <p class="text-gray-600 text-sm">Product strategy expert specializing in data analytics and user experience design.</p>
+                    </div>
+                </div>
+                
+                <div class="speaker-card">
+                    <div class="speaker-image">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=500&fit=crop&crop=face" 
+                             alt="Lisa Thompson" class="w-full h-80 object-cover">
+                        <div class="speaker-overlay">
+                            <div class="speaker-social">
+                                <a href="#" class="speaker-social-link">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="#" class="speaker-social-link">
+                                    <i class="fab fa-linkedin"></i>
+                                </a>
+                                <a href="#" class="speaker-social-link">
+                                    <i class="fas fa-globe"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Lisa Thompson</h3>
+                        <p class="text-red-600 mb-3">Cybersecurity Lead, SecureNet</p>
+                        <p class="text-gray-600 text-sm">Cybersecurity expert with deep knowledge of threat detection and prevention strategies.</p>
+                    </div>
+                </div>
+                
+                <div class="speaker-card">
+                    <div class="speaker-image">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=500&fit=crop&crop=face" 
+                             alt="James Wilson" class="w-full h-80 object-cover">
+                        <div class="speaker-overlay">
+                            <div class="speaker-social">
+                                <a href="#" class="speaker-social-link">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="#" class="speaker-social-link">
+                                    <i class="fab fa-linkedin"></i>
+                                </a>
+                                <a href="#" class="speaker-social-link">
+                                    <i class="fas fa-globe"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">James Wilson</h3>
+                        <p class="text-red-600 mb-3">IoT Architect, SmartTech</p>
+                        <p class="text-gray-600 text-sm">Internet of Things specialist focused on smart city solutions and connected devices.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section id="schedule" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                    Event Schedule
+                </h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-red-600 to-orange-600 mx-auto mb-6"></div>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    A full day of inspiring talks, workshops, and networking opportunities.
+                </p>
+            </div>
+            
+            <div class="max-w-4xl mx-auto">
+                <div class="schedule-item" data-day="main">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between">
+                        <div class="flex-1">
+                            <div class="schedule-time">09:00 - 09:30</div>
+                            <h3 class="schedule-title">Opening Ceremony</h3>
+                            <p class="schedule-speaker">Welcome and Introduction</p>
+                            <p class="schedule-description">Kick off the conference with an inspiring opening ceremony and overview of the day's events.</p>
+                        </div>
+                        <div class="mt-4 md:mt-0 md:ml-8">
+                            <span class="px-3 py-1 bg-red-100 text-red-800 text-sm rounded-full">Main Stage</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="schedule-item" data-day="main">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between">
+                        <div class="flex-1">
+                            <div class="schedule-time">09:30 - 10:30</div>
+                            <h3 class="schedule-title">The Future of AI</h3>
+                            <p class="schedule-speaker">Dr. Sarah Johnson</p>
+                            <p class="schedule-description">Explore the latest developments in artificial intelligence and their impact on various industries.</p>
+                        </div>
+                        <div class="mt-4 md:mt-0 md:ml-8">
+                            <span class="px-3 py-1 bg-red-100 text-red-800 text-sm rounded-full">Main Stage</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="schedule-item" data-day="main">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between">
+                        <div class="flex-1">
+                            <div class="schedule-time">10:45 - 11:45</div>
+                            <h3 class="schedule-title">Blockchain Revolution</h3>
+                            <p class="schedule-speaker">Michael Chen</p>
+                            <p class="schedule-description">Discover how blockchain technology is transforming finance and beyond.</p>
+                        </div>
+                        <div class="mt-4 md:mt-0 md:ml-8">
+                            <span class="px-3 py-1 bg-red-100 text-red-800 text-sm rounded-full">Main Stage</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="schedule-item" data-day="main">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between">
+                        <div class="flex-1">
+                            <div class="schedule-time">12:00 - 13:00</div>
+                            <h3 class="schedule-title">Lunch & Networking</h3>
+                            <p class="schedule-speaker">Networking Session</p>
+                            <p class="schedule-description">Enjoy lunch while connecting with fellow attendees and speakers.</p>
+                        </div>
+                        <div class="mt-4 md:mt-0 md:ml-8">
+                            <span class="px-3 py-1 bg-orange-100 text-orange-800 text-sm rounded-full">Networking</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="schedule-item" data-day="main">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between">
+                        <div class="flex-1">
+                            <div class="schedule-time">13:00 - 14:00</div>
+                            <h3 class="schedule-title">Cloud Computing Trends</h3>
+                            <p class="schedule-speaker">Emily Rodriguez</p>
+                            <p class="schedule-description">Latest trends in cloud computing and their implications for businesses.</p>
+                        </div>
+                        <div class="mt-4 md:mt-0 md:ml-8">
+                            <span class="px-3 py-1 bg-red-100 text-red-800 text-sm rounded-full">Main Stage</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="schedule-item" data-day="main">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between">
+                        <div class="flex-1">
+                            <div class="schedule-time">14:15 - 15:15</div>
+                            <h3 class="schedule-title">Data-Driven Product Design</h3>
+                            <p class="schedule-speaker">David Kim</p>
+                            <p class="schedule-description">How to use data analytics to create better user experiences and products.</p>
+                        </div>
+                        <div class="mt-4 md:mt-0 md:ml-8">
+                            <span class="px-3 py-1 bg-red-100 text-red-800 text-sm rounded-full">Main Stage</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="schedule-item" data-day="main">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between">
+                        <div class="flex-1">
+                            <div class="schedule-time">15:30 - 16:30</div>
+                            <h3 class="schedule-title">Cybersecurity in 2024</h3>
+                            <p class="schedule-speaker">Lisa Thompson</p>
+                            <p class="schedule-description">Current cybersecurity threats and best practices for protection.</p>
+                        </div>
+                        <div class="mt-4 md:mt-0 md:ml-8">
+                            <span class="px-3 py-1 bg-red-100 text-red-800 text-sm rounded-full">Main Stage</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="schedule-item" data-day="main">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between">
+                        <div class="flex-1">
+                            <div class="schedule-time">16:45 - 17:45</div>
+                            <h3 class="schedule-title">IoT and Smart Cities</h3>
+                            <p class="schedule-speaker">James Wilson</p>
+                            <p class="schedule-description">How IoT is transforming urban environments and creating smarter cities.</p>
+                        </div>
+                        <div class="mt-4 md:mt-0 md:ml-8">
+                            <span class="px-3 py-1 bg-red-100 text-red-800 text-sm rounded-full">Main Stage</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="schedule-item" data-day="main">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between">
+                        <div class="flex-1">
+                            <div class="schedule-time">18:00 - 19:00</div>
+                            <h3 class="schedule-title">Closing Remarks & Networking</h3>
+                            <p class="schedule-speaker">Conference Wrap-up</p>
+                            <p class="schedule-description">Final thoughts and extended networking session with refreshments.</p>
+                        </div>
+                        <div class="mt-4 md:mt-0 md:ml-8">
+                            <span class="px-3 py-1 bg-orange-100 text-orange-800 text-sm rounded-full">Networking</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tickets Section -->
+    <section id="tickets" class="py-20 bg-gradient-to-br from-gray-50 to-red-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                    Get Your Tickets
+                </h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-red-600 to-orange-600 mx-auto mb-6"></div>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Choose the perfect ticket option for your needs and secure your spot at Tech Conference 2024.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <div class="ticket-card" data-type="early-bird">
+                    <div class="text-center mb-6">
+                        <h3 class="text-2xl font-bold mb-2">Early Bird</h3>
+                        <div class="ticket-price">$199</div>
+                        <p class="text-gray-600">Limited time offer</p>
+                    </div>
+                    <div class="ticket-features">
+                        <div class="ticket-feature">
+                            <i class="fas fa-check"></i>
+                            <span>Full conference access</span>
+                        </div>
+                        <div class="ticket-feature">
+                            <i class="fas fa-check"></i>
+                            <span>Lunch included</span>
+                        </div>
+                        <div class="ticket-feature">
+                            <i class="fas fa-check"></i>
+                            <span>Networking sessions</span>
+                        </div>
+                        <div class="ticket-feature">
+                            <i class="fas fa-check"></i>
+                            <span>Conference materials</span>
+                        </div>
+                    </div>
+                    <button class="w-full btn-primary">
+                        Select Early Bird
+                    </button>
+                </div>
+                
+                <div class="ticket-card relative" data-type="regular">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2">
+                        <span class="bg-red-500 text-white px-4 py-2 rounded-full text-sm font-medium">Most Popular</span>
+                    </div>
+                    <div class="text-center mb-6">
+                        <h3 class="text-2xl font-bold mb-2">Regular</h3>
+                        <div class="ticket-price">$299</div>
+                        <p class="text-gray-600">Standard admission</p>
+                    </div>
+                    <div class="ticket-features">
+                        <div class="ticket-feature">
+                            <i class="fas fa-check"></i>
+                            <span>Full conference access</span>
+                        </div>
+                        <div class="ticket-feature">
+                            <i class="fas fa-check"></i>
+                            <span>Lunch included</span>
+                        </div>
+                        <div class="ticket-feature">
+                            <i class="fas fa-check"></i>
+                            <span>Networking sessions</span>
+                        </div>
+                        <div class="ticket-feature">
+                            <i class="fas fa-check"></i>
+                            <span>Conference materials</span>
+                        </div>
+                        <div class="ticket-feature">
+                            <i class="fas fa-check"></i>
+                            <span>Workshop access</span>
+                        </div>
+                    </div>
+                    <button class="w-full btn-primary">
+                        Select Regular
+                    </button>
+                </div>
+                
+                <div class="ticket-card" data-type="vip">
+                    <div class="text-center mb-6">
+                        <h3 class="text-2xl font-bold mb-2">VIP</h3>
+                        <div class="ticket-price">$499</div>
+                        <p class="text-gray-600">Premium experience</p>
+                    </div>
+                    <div class="ticket-features">
+                        <div class="ticket-feature">
+                            <i class="fas fa-check"></i>
+                            <span>All Regular features</span>
+                        </div>
+                        <div class="ticket-feature">
+                            <i class="fas fa-check"></i>
+                            <span>VIP seating</span>
+                        </div>
+                        <div class="ticket-feature">
+                            <i class="fas fa-check"></i>
+                            <span>Speaker meet & greet</span>
+                        </div>
+                        <div class="ticket-feature">
+                            <i class="fas fa-check"></i>
+                            <span>Exclusive networking dinner</span>
+                        </div>
+                        <div class="ticket-feature">
+                            <i class="fas fa-check"></i>
+                            <span>Priority registration</span>
+                        </div>
+                    </div>
+                    <button class="w-full btn-primary">
+                        Select VIP
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Registration Form -->
+            <div class="mt-16 max-w-2xl mx-auto">
+                <div class="registration-form">
+                    <h3 class="text-2xl font-bold mb-6 text-center">Register Now</h3>
+                    <form class="registration-form">
+                        <div class="grid md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label for="name" class="form-label">Full Name</label>
+                                <input type="text" id="name" name="name" class="form-input" required>
+                            </div>
+                            <div>
+                                <label for="email" class="form-label">Email Address</label>
+                                <input type="email" id="email" name="email" class="form-input" required>
+                            </div>
+                        </div>
+                        
+                        <div class="grid md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label for="company" class="form-label">Company</label>
+                                <input type="text" id="company" name="company" class="form-input">
+                            </div>
+                            <div>
+                                <label for="phone" class="form-label">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" class="form-input">
+                            </div>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label for="ticketType" class="form-label">Ticket Type</label>
+                            <select id="ticketType" name="ticketType" class="form-select" required>
+                                <option value="">Select a ticket type</option>
+                                <option value="early-bird">Early Bird - $199</option>
+                                <option value="regular">Regular - $299</option>
+                                <option value="vip">VIP - $499</option>
+                            </select>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label for="specialRequests" class="form-label">Special Requests</label>
+                            <textarea id="specialRequests" name="specialRequests" rows="4" class="form-textarea"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary w-full">
+                            <i class="fas fa-ticket-alt mr-2"></i>
+                            Complete Registration
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                    Get in Touch
+                </h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-red-600 to-orange-600 mx-auto mb-6"></div>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Have questions about the conference? We'd love to hear from you.
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-2xl font-bold mb-6">Contact Information</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-red-100 rounded-xl flex items-center justify-center mr-4">
+                                <i class="fas fa-envelope text-red-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Email</h4>
+                                <p class="text-gray-600">info@techconf2024.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-red-100 rounded-xl flex items-center justify-center mr-4">
+                                <i class="fas fa-phone text-red-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Phone</h4>
+                                <p class="text-gray-600">+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-red-100 rounded-xl flex items-center justify-center mr-4">
+                                <i class="fas fa-map-marker-alt text-red-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Venue</h4>
+                                <p class="text-gray-600">San Francisco Convention Center<br>123 Tech Street, San Francisco, CA 94105</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8">
+                        <h4 class="font-semibold text-gray-800 mb-4">Follow Us</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="w-12 h-12 bg-red-100 rounded-xl flex items-center justify-center text-red-600 hover:bg-red-600 hover:text-white transition-all duration-300">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 bg-red-100 rounded-xl flex items-center justify-center text-red-600 hover:bg-red-600 hover:text-white transition-all duration-300">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 bg-red-100 rounded-xl flex items-center justify-center text-red-600 hover:bg-red-600 hover:text-white transition-all duration-300">
+                                <i class="fab fa-facebook"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 bg-red-100 rounded-xl flex items-center justify-center text-red-600 hover:bg-red-600 hover:text-white transition-all duration-300">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-50 p-8 rounded-2xl">
+                    <form>
+                        <div class="grid md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label for="contactName" class="form-label">Name</label>
+                                <input type="text" id="contactName" name="contactName" class="form-input" required>
+                            </div>
+                            <div>
+                                <label for="contactEmail" class="form-label">Email</label>
+                                <input type="email" id="contactEmail" name="contactEmail" class="form-input" required>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label for="contactSubject" class="form-label">Subject</label>
+                            <input type="text" id="contactSubject" name="contactSubject" class="form-input" required>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label for="contactMessage" class="form-label">Message</label>
+                            <textarea id="contactMessage" name="contactMessage" rows="6" class="form-textarea" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary w-full">
+                            <i class="fas fa-paper-plane mr-2"></i>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-2xl font-bold bg-gradient-to-r from-red-400 to-orange-400 bg-clip-text text-transparent mb-4">
+                        TechConf 2024
+                    </h3>
+                    <p class="text-gray-400 mb-4">
+                        The premier technology conference bringing together innovators, 
+                        thought leaders, and industry experts.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i class="fab fa-linkedin text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i class="fab fa-facebook text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-400 hover:text-white transition-colors">Home</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-white transition-colors">About</a></li>
+                        <li><a href="#speakers" class="text-gray-400 hover:text-white transition-colors">Speakers</a></li>
+                        <li><a href="#schedule" class="text-gray-400 hover:text-white transition-colors">Schedule</a></li>
+                        <li><a href="#tickets" class="text-gray-400 hover:text-white transition-colors">Tickets</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Event Info</h4>
+                    <ul class="space-y-2">
+                        <li class="text-gray-400">December 15, 2024</li>
+                        <li class="text-gray-400">San Francisco, CA</li>
+                        <li class="text-gray-400">9:00 AM - 7:00 PM</li>
+                        <li class="text-gray-400">1000+ Attendees</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contact</h4>
+                    <ul class="space-y-2">
+                        <li class="text-gray-400">info@techconf2024.com</li>
+                        <li class="text-gray-400">+1 (555) 123-4567</li>
+                        <li class="text-gray-400">San Francisco Convention Center</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center">
+                <p class="text-gray-400">
+                    © 2024 Tech Conference. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+name: CI
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - uses: actions/checkout@v4
+    
+    - name: Setup Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: '18'
+        
+    - name: Install dependencies
+      run: |
+        npm install -g html-validate
+        npm install -g stylelint
+        npm install -g stylelint-config-standard
+        
+    - name: Validate HTML files
+      run: |
+        find . -name "*.html" -not -path "./node_modules/*" -not -path "./.git/*" | xargs html-validate
+        
+    - name: Validate CSS files
+      run: |
+        find . -name "*.css" -not -path "./node_modules/*" -not -path "./.git/*" | xargs stylelint
+        
+    - name: Check for broken links
+      run: |
+        npm install -g broken-link-checker
+        find . -name "*.html" -not -path "./node_modules/*" -not -path "./.git/*" | head -1 | xargs blc --recursive --ordered --exclude-external
+        
+    - name: Validate file structure
+      run: |
+        for dir in */; do
+          if [ -d "$dir" ] && [ "$dir" != "node_modules/" ] && [ "$dir" != ".git/" ]; then
+            echo "Checking structure for $dir"
+            if [ ! -f "${dir}index.html" ]; then
+              echo "❌ Missing index.html in $dir"
+              exit 1
+            fi
+            if [ ! -d "${dir}css" ]; then
+              echo "❌ Missing css directory in $dir"
+              exit 1
+            fi
+            if [ ! -f "${dir}css/style.css" ]; then
+              echo "❌ Missing style.css in ${dir}css/"
+              exit 1
+            fi
+            echo "✅ $dir structure is valid"
+          fi
+        done

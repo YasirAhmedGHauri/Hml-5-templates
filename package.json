@@ -1,0 +1,43 @@
+{
+  "name": "html5-templates",
+  "version": "1.0.0",
+  "description": "A collection of modern, responsive HTML5 templates for various business needs",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "validate": "html-validate **/*.html && stylelint **/*.css",
+    "serve": "python3 -m http.server 8000",
+    "lint": "html-validate **/*.html && stylelint **/*.css",
+    "format": "prettier --write \"**/*.{html,css,js,md}\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/html5-templates.git"
+  },
+  "keywords": [
+    "html5",
+    "templates",
+    "responsive",
+    "landing-page",
+    "portfolio",
+    "agency",
+    "fitness",
+    "startup",
+    "event"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/yourusername/html5-templates/issues"
+  },
+  "homepage": "https://github.com/yourusername/html5-templates#readme",
+  "devDependencies": {
+    "html-validate": "^8.0.0",
+    "stylelint": "^15.0.0",
+    "stylelint-config-standard": "^34.0.0",
+    "prettier": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

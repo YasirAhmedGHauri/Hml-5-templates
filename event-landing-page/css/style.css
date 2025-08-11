@@ -1,0 +1,396 @@
+/* Custom CSS for Event Landing Page */
+
+/* Custom Properties */
+:root {
+    --primary-gradient: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
+    --secondary-gradient: linear-gradient(135deg, #4834d4 0%, #686de0 100%);
+    --accent-color: #ff6b6b;
+    --text-primary: #2d3436;
+    --text-secondary: #636e72;
+    --bg-light: #f8f9fa;
+    --bg-white: #ffffff;
+}
+
+/* Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: var(--text-primary);
+}
+
+/* Typography */
+.font-poppins {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Navigation */
+.nav-link {
+    @apply text-gray-700 hover:text-red-600 px-3 py-2 rounded-md text-sm font-medium transition-all duration-300 relative;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background: var(--primary-gradient);
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.mobile-menu-btn {
+    @apply p-2 rounded-md text-gray-700 hover:text-red-600 hover:bg-gray-100 transition-colors duration-200;
+}
+
+/* Buttons */
+.btn-primary {
+    @apply inline-flex items-center px-8 py-4 bg-gradient-to-r from-red-500 to-orange-500 text-white font-semibold rounded-full shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300;
+}
+
+.btn-secondary {
+    @apply inline-flex items-center px-8 py-4 border-2 border-red-500 text-red-500 font-semibold rounded-full hover:bg-red-500 hover:text-white transform hover:-translate-y-1 transition-all duration-300;
+}
+
+/* Countdown Timer */
+.countdown-item {
+    @apply bg-white rounded-2xl shadow-lg p-6 text-center transform hover:-translate-y-2 transition-all duration-300;
+}
+
+.countdown-number {
+    @apply text-4xl md:text-6xl font-bold text-red-600 mb-2;
+}
+
+.countdown-label {
+    @apply text-sm text-gray-600 uppercase tracking-wider;
+}
+
+/* Speaker Cards */
+.speaker-card {
+    @apply bg-white rounded-2xl shadow-lg overflow-hidden transform hover:-translate-y-2 transition-all duration-300;
+}
+
+.speaker-image {
+    @apply relative overflow-hidden;
+}
+
+.speaker-overlay {
+    @apply absolute inset-0 bg-black bg-opacity-0 flex items-center justify-center transition-all duration-300;
+}
+
+.speaker-card:hover .speaker-overlay {
+    @apply bg-opacity-70;
+}
+
+.speaker-social {
+    @apply flex space-x-4 opacity-0 transform translate-y-4 transition-all duration-300;
+}
+
+.speaker-card:hover .speaker-social {
+    @apply opacity-100 translate-y-0;
+}
+
+.speaker-social-link {
+    @apply w-12 h-12 bg-white rounded-full flex items-center justify-center text-gray-800 hover:text-red-600 hover:bg-red-50 transition-all duration-300;
+}
+
+/* Schedule Items */
+.schedule-item {
+    @apply bg-white rounded-xl shadow-lg p-6 mb-6 transform hover:-translate-y-1 transition-all duration-300 border-l-4 border-transparent hover:border-red-500;
+}
+
+.schedule-time {
+    @apply text-red-600 font-bold text-lg;
+}
+
+.schedule-title {
+    @apply text-xl font-bold mb-2 text-gray-800;
+}
+
+.schedule-speaker {
+    @apply text-gray-600 mb-2;
+}
+
+.schedule-description {
+    @apply text-gray-500 text-sm;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+.animate-fade-in {
+    animation: fadeIn 1s ease-out;
+}
+
+.animate-slide-left {
+    animation: slideInLeft 1s ease-out;
+}
+
+.animate-slide-right {
+    animation: slideInRight 1s ease-out;
+}
+
+.animate-pulse {
+    animation: pulse 2s infinite;
+}
+
+.animate-float {
+    animation: float 6s ease-in-out infinite;
+}
+
+/* Registration Form */
+.registration-form {
+    @apply bg-white p-8 rounded-2xl shadow-xl;
+}
+
+.form-label {
+    @apply block text-sm font-medium text-gray-700 mb-2;
+}
+
+.form-input, .form-select, .form-textarea {
+    @apply w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-red-500 focus:border-transparent transition-all duration-300;
+}
+
+.form-textarea {
+    @apply resize-none;
+}
+
+/* Testimonials */
+.testimonial-card {
+    @apply bg-white p-8 rounded-2xl shadow-lg text-center transform hover:-translate-y-2 transition-all duration-300;
+}
+
+.testimonial-avatar {
+    @apply w-16 h-16 rounded-full mx-auto mb-4 border-4 border-red-100;
+}
+
+.testimonial-text {
+    @apply text-gray-600 mb-4 italic;
+}
+
+.testimonial-author {
+    @apply font-semibold text-gray-800;
+}
+
+.testimonial-company {
+    @apply text-sm text-gray-500;
+}
+
+/* Gallery */
+.gallery-item {
+    @apply relative overflow-hidden rounded-xl transform hover:scale-105 transition-all duration-300;
+}
+
+.gallery-overlay {
+    @apply absolute inset-0 bg-black bg-opacity-0 flex items-center justify-center transition-all duration-300;
+}
+
+.gallery-item:hover .gallery-overlay {
+    @apply bg-opacity-70;
+}
+
+.gallery-icon {
+    @apply text-white text-3xl opacity-0 transform scale-0 transition-all duration-300;
+}
+
+.gallery-item:hover .gallery-icon {
+    @apply opacity-100 scale-100;
+}
+
+/* Scroll Animations */
+.scroll-animate {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.8s ease;
+}
+
+.scroll-animate.animate {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .mobile-menu {
+        @apply fixed inset-0 bg-white z-50 flex flex-col items-center justify-center space-y-8;
+    }
+    
+    .mobile-menu a {
+        @apply text-2xl font-semibold text-gray-800 hover:text-red-600 transition-colors;
+    }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(135deg, #ee5a24 0%, #ff6b6b 100%);
+}
+
+/* Loading Animation */
+.loading {
+    @apply fixed inset-0 bg-white z-50 flex items-center justify-center;
+}
+
+.loading-spinner {
+    @apply w-16 h-16 border-4 border-red-200 border-t-red-600 rounded-full animate-spin;
+}
+
+/* Hover Effects */
+.hover-lift {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-lift:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Gradient Text */
+.gradient-text {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Glass Effect */
+.glass {
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+/* Progress Bar */
+.progress-bar {
+    @apply w-full bg-gray-200 rounded-full h-2;
+}
+
+.progress-fill {
+    @apply bg-gradient-to-r from-red-500 to-orange-500 h-2 rounded-full transition-all duration-1000;
+}
+
+/* Ticket Card */
+.ticket-card {
+    @apply bg-white rounded-2xl shadow-lg p-6 transform hover:-translate-y-2 transition-all duration-300 border border-gray-100;
+}
+
+.ticket-price {
+    @apply text-3xl font-bold text-red-600 mb-2;
+}
+
+.ticket-features {
+    @apply space-y-3 mb-6;
+}
+
+.ticket-feature {
+    @apply flex items-center text-gray-600;
+}
+
+.ticket-feature i {
+    @apply text-green-500 mr-3;
+}
+
+/* Venue Section */
+.venue-card {
+    @apply bg-white rounded-2xl shadow-lg overflow-hidden transform hover:-translate-y-2 transition-all duration-300;
+}
+
+.venue-image {
+    @apply w-full h-48 object-cover;
+}
+
+.venue-info {
+    @apply p-6;
+}
+
+.venue-name {
+    @apply text-xl font-bold mb-2 text-gray-800;
+}
+
+.venue-address {
+    @apply text-gray-600 mb-4;
+}
+
+.venue-features {
+    @apply flex flex-wrap gap-2;
+}
+
+.venue-feature {
+    @apply px-3 py-1 bg-red-100 text-red-800 text-sm rounded-full;
+}

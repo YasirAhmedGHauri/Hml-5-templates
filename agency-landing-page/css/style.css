@@ -1,0 +1,356 @@
+/* Custom CSS for Creative Studio Agency Template */
+
+/* Custom Properties */
+:root {
+    --primary-gradient: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
+    --secondary-gradient: linear-gradient(135deg, #2ed573 0%, #1e90ff 100%);
+    --accent-color: #ff6b6b;
+    --text-primary: #2c3e50;
+    --text-secondary: #7f8c8d;
+    --bg-light: #f8f9fa;
+    --bg-white: #ffffff;
+    --bg-dark: #2c3e50;
+}
+
+/* Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: var(--text-primary);
+}
+
+/* Typography */
+.font-poppins {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Navigation */
+.nav-link {
+    @apply text-gray-700 hover:text-red-500 px-3 py-2 rounded-md text-sm font-medium transition-all duration-300 relative;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background: var(--primary-gradient);
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.mobile-menu-btn {
+    @apply p-2 rounded-md text-gray-700 hover:text-red-500 hover:bg-gray-100 transition-colors duration-200;
+}
+
+/* Buttons */
+.btn-primary {
+    @apply inline-flex items-center px-8 py-4 bg-gradient-to-r from-red-500 to-orange-500 text-white font-semibold rounded-full shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300;
+}
+
+.btn-secondary {
+    @apply inline-flex items-center px-8 py-4 border-2 border-red-500 text-red-500 font-semibold rounded-full hover:bg-red-500 hover:text-white transform hover:-translate-y-1 transition-all duration-300;
+}
+
+.btn-outline {
+    @apply inline-flex items-center px-4 py-2 border border-gray-300 text-gray-700 font-medium rounded-md hover:border-blue-600 hover:text-blue-600 transition-all duration-300;
+}
+
+/* Hero Section */
+.hero-bg {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-pattern {
+    background-image: 
+        radial-gradient(circle at 25% 25%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 75% 75%, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
+    background-size: 100px 100px;
+}
+
+.hero-bg::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="50" cy="50" r="1" fill="white" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+    opacity: 0.3;
+}
+
+/* Service Cards */
+.service-card {
+    @apply bg-white p-8 rounded-2xl shadow-lg transform hover:-translate-y-2 transition-all duration-300 border border-gray-100;
+}
+
+.service-icon {
+    @apply w-20 h-20 bg-red-100 rounded-2xl flex items-center justify-center text-red-500 mb-6;
+}
+
+/* Portfolio Items */
+.portfolio-item {
+    @apply bg-white rounded-xl shadow-lg overflow-hidden transform hover:-translate-y-2 transition-all duration-300;
+}
+
+.portfolio-image {
+    @apply relative overflow-hidden;
+}
+
+.portfolio-overlay {
+    @apply absolute inset-0 bg-black bg-opacity-0 flex items-center justify-center transition-all duration-300;
+}
+
+.portfolio-item:hover .portfolio-overlay {
+    @apply bg-opacity-70;
+}
+
+.portfolio-links {
+    @apply flex space-x-4 opacity-0 transform translate-y-4 transition-all duration-300;
+}
+
+.portfolio-item:hover .portfolio-links {
+    @apply opacity-100 translate-y-0;
+}
+
+.portfolio-link {
+    @apply w-12 h-12 bg-white rounded-full flex items-center justify-center text-gray-800 hover:text-blue-600 hover:bg-blue-50 transition-all duration-300;
+}
+
+/* Team Cards */
+.team-card {
+    @apply bg-white p-6 rounded-xl shadow-lg text-center transform hover:-translate-y-1 transition-all duration-300;
+}
+
+.team-avatar {
+    @apply w-24 h-24 rounded-full mx-auto mb-4 border-4 border-blue-100;
+}
+
+.team-social {
+    @apply flex justify-center space-x-4 mt-4;
+}
+
+.team-social-link {
+    @apply w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 hover:bg-blue-600 hover:text-white transition-all duration-300;
+}
+
+/* Testimonials */
+.testimonial-card {
+    @apply bg-white p-8 rounded-2xl shadow-lg text-center transform hover:-translate-y-2 transition-all duration-300;
+}
+
+.testimonial-avatar {
+    @apply w-16 h-16 rounded-full mx-auto mb-4 border-4 border-blue-100;
+}
+
+.testimonial-text {
+    @apply text-gray-600 mb-4 italic;
+}
+
+.testimonial-author {
+    @apply font-semibold text-gray-800;
+}
+
+.testimonial-company {
+    @apply text-sm text-gray-500;
+}
+
+/* Contact Form */
+.contact-form {
+    @apply bg-white p-8 rounded-2xl shadow-xl;
+}
+
+.form-label {
+    @apply block text-sm font-medium text-gray-700 mb-2;
+}
+
+.form-input, .form-textarea {
+    @apply w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-300;
+}
+
+.form-textarea {
+    @apply resize-none;
+}
+
+/* Stats Section */
+.stats-section {
+    @apply bg-gradient-to-r from-red-500 to-orange-500 text-white py-16;
+}
+
+.stat-item {
+    @apply text-center;
+}
+
+.stat-number {
+    @apply text-4xl font-bold mb-2;
+}
+
+.stat-label {
+    @apply text-lg opacity-90;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+.animate-fade-in {
+    animation: fadeIn 1s ease-out;
+}
+
+.animate-slide-left {
+    animation: slideInLeft 1s ease-out;
+}
+
+.animate-slide-right {
+    animation: slideInRight 1s ease-out;
+}
+
+.animate-float {
+    animation: float 6s ease-in-out infinite;
+}
+
+/* Scroll Animations */
+.scroll-animate {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.8s ease;
+}
+
+.scroll-animate.animate {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .mobile-menu {
+        @apply fixed inset-0 bg-white z-50 flex flex-col items-center justify-center space-y-8;
+    }
+    
+    .mobile-menu a {
+        @apply text-2xl font-semibold text-gray-800 hover:text-blue-600 transition-colors;
+    }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(135deg, #5a67d8 0%, #6b46c1 100%);
+}
+
+/* Loading Animation */
+.loading {
+    @apply fixed inset-0 bg-white z-50 flex items-center justify-center;
+}
+
+.loading-spinner {
+    @apply w-16 h-16 border-4 border-blue-200 border-t-blue-600 rounded-full animate-spin;
+}
+
+/* Hover Effects */
+.hover-lift {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-lift:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Gradient Text */
+.gradient-text {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Glass Effect */
+.glass {
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+/* Contact Info */
+.contact-info {
+    @apply flex items-center space-x-4 p-6 bg-gray-50 rounded-xl;
+}
+
+.contact-icon {
+    @apply w-16 h-16 bg-red-100 rounded-xl flex items-center justify-center text-red-500;
+}
+
+/* Social Links */
+.social-link {
+    @apply w-12 h-12 bg-red-100 rounded-xl flex items-center justify-center text-red-500 hover:bg-red-500 hover:text-white transition-all duration-300;
+}

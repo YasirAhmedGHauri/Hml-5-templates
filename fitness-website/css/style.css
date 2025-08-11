@@ -1,0 +1,515 @@
+/* Custom CSS for Fitness Website Template */
+
+/* Custom Properties */
+:root {
+    --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    --secondary-gradient: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    --accent-color: #667eea;
+    --text-primary: #1f2937;
+    --text-secondary: #6b7280;
+    --bg-light: #f9fafb;
+    --bg-white: #ffffff;
+}
+
+/* Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: var(--text-primary);
+}
+
+/* Typography */
+.font-poppins {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Navigation */
+.nav-link {
+    @apply text-gray-700 hover:text-purple-600 px-3 py-2 rounded-md text-sm font-medium transition-all duration-300 relative;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background: var(--primary-gradient);
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.mobile-menu-btn {
+    @apply p-2 rounded-md text-gray-700 hover:text-purple-600 hover:bg-gray-100 transition-colors duration-200;
+}
+
+/* Buttons */
+.btn-primary {
+    @apply inline-flex items-center px-8 py-4 bg-gradient-to-r from-purple-600 to-blue-600 text-white font-semibold rounded-full shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300;
+}
+
+.btn-secondary {
+    @apply inline-flex items-center px-8 py-4 border-2 border-purple-600 text-purple-600 font-semibold rounded-full hover:bg-purple-600 hover:text-white transform hover:-translate-y-1 transition-all duration-300;
+}
+
+.btn-outline {
+    @apply inline-flex items-center px-6 py-3 border-2 border-gray-300 text-gray-700 font-medium rounded-lg hover:border-purple-600 hover:text-purple-600 transition-all duration-300;
+}
+
+/* Hero Section */
+.hero-bg {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-bg::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="50" cy="50" r="1" fill="white" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+    opacity: 0.3;
+}
+
+/* Class Cards */
+.class-card {
+    @apply bg-white rounded-2xl shadow-lg overflow-hidden transform hover:-translate-y-2 transition-all duration-300;
+}
+
+.class-image {
+    @apply relative overflow-hidden;
+}
+
+.class-overlay {
+    @apply absolute inset-0 bg-black bg-opacity-0 flex items-center justify-center transition-all duration-300;
+}
+
+.class-card:hover .class-overlay {
+    @apply bg-opacity-70;
+}
+
+.class-details {
+    @apply opacity-0 transform translate-y-4 transition-all duration-300;
+}
+
+.class-card:hover .class-details {
+    @apply opacity-100 translate-y-0;
+}
+
+/* Trainer Cards */
+.trainer-card {
+    @apply bg-white rounded-2xl shadow-lg overflow-hidden transform hover:-translate-y-2 transition-all duration-300;
+}
+
+.trainer-image {
+    @apply relative overflow-hidden;
+}
+
+.trainer-overlay {
+    @apply absolute inset-0 bg-black bg-opacity-0 flex items-center justify-center transition-all duration-300;
+}
+
+.trainer-card:hover .trainer-overlay {
+    @apply bg-opacity-70;
+}
+
+.trainer-social {
+    @apply flex space-x-4 opacity-0 transform translate-y-4 transition-all duration-300;
+}
+
+.trainer-card:hover .trainer-social {
+    @apply opacity-100 translate-y-0;
+}
+
+.trainer-social-link {
+    @apply w-12 h-12 bg-white rounded-full flex items-center justify-center text-gray-800 hover:text-purple-600 hover:bg-purple-50 transition-all duration-300;
+}
+
+/* Pricing Cards */
+.pricing-card {
+    @apply bg-white p-8 rounded-2xl shadow-lg transform hover:-translate-y-2 transition-all duration-300 border border-gray-100;
+}
+
+.pricing-card.featured {
+    @apply ring-2 ring-purple-500 relative;
+}
+
+.pricing-card.featured::before {
+    content: 'Most Popular';
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 4px 16px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.pricing-price {
+    @apply text-4xl font-bold text-purple-600 mb-2;
+}
+
+.pricing-features {
+    @apply space-y-3 mb-8;
+}
+
+.pricing-feature {
+    @apply flex items-center text-gray-600;
+}
+
+.pricing-feature i {
+    @apply text-green-500 mr-3;
+}
+
+/* Schedule */
+.schedule-item {
+    @apply bg-white rounded-xl shadow-lg p-6 mb-6 transform hover:-translate-y-1 transition-all duration-300 border-l-4 border-transparent hover:border-purple-500;
+}
+
+.schedule-time {
+    @apply text-purple-600 font-bold text-lg;
+}
+
+.schedule-title {
+    @apply text-xl font-bold mb-2 text-gray-800;
+}
+
+.schedule-trainer {
+    @apply text-gray-600 mb-2;
+}
+
+.schedule-description {
+    @apply text-gray-500 text-sm;
+}
+
+/* Testimonials */
+.testimonial-card {
+    @apply bg-white p-8 rounded-2xl shadow-lg text-center transform hover:-translate-y-2 transition-all duration-300;
+}
+
+.testimonial-avatar {
+    @apply w-16 h-16 rounded-full mx-auto mb-4 border-4 border-purple-100;
+}
+
+.testimonial-text {
+    @apply text-gray-600 mb-4 italic;
+}
+
+.testimonial-author {
+    @apply font-semibold text-gray-800;
+}
+
+.testimonial-company {
+    @apply text-sm text-gray-500;
+}
+
+/* Contact Form */
+.contact-form {
+    @apply bg-white p-8 rounded-2xl shadow-xl;
+}
+
+.form-label {
+    @apply block text-sm font-medium text-gray-700 mb-2;
+}
+
+.form-input, .form-textarea {
+    @apply w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-purple-500 focus:border-transparent transition-all duration-300;
+}
+
+.form-textarea {
+    @apply resize-none;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+.animate-fade-in {
+    animation: fadeIn 1s ease-out;
+}
+
+.animate-slide-left {
+    animation: slideInLeft 1s ease-out;
+}
+
+.animate-slide-right {
+    animation: slideInRight 1s ease-out;
+}
+
+.animate-float {
+    animation: float 6s ease-in-out infinite;
+}
+
+.animate-pulse {
+    animation: pulse 2s infinite;
+}
+
+/* Scroll Animations */
+.scroll-animate {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.8s ease;
+}
+
+.scroll-animate.animate {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .mobile-menu {
+        @apply fixed inset-0 bg-white z-50 flex flex-col items-center justify-center space-y-8;
+    }
+    
+    .mobile-menu a {
+        @apply text-2xl font-semibold text-gray-800 hover:text-purple-600 transition-colors;
+    }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(135deg, #5a67d8 0%, #6b46c1 100%);
+}
+
+/* Loading Animation */
+.loading {
+    @apply fixed inset-0 bg-white z-50 flex items-center justify-center;
+}
+
+.loading-spinner {
+    @apply w-16 h-16 border-4 border-purple-200 border-t-purple-600 rounded-full animate-spin;
+}
+
+/* Hover Effects */
+.hover-lift {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-lift:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Gradient Text */
+.gradient-text {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Glass Effect */
+.glass {
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+/* Stats Section */
+.stats-card {
+    @apply text-center p-6 bg-white rounded-xl shadow-lg transform hover:-translate-y-1 transition-all duration-300;
+}
+
+.stats-number {
+    @apply text-3xl font-bold text-purple-600 mb-2;
+}
+
+.stats-label {
+    @apply text-gray-600 text-sm;
+}
+
+/* Class Schedule */
+.schedule-filter {
+    @apply px-4 py-2 border border-gray-300 rounded-lg text-gray-700 hover:bg-purple-600 hover:text-white hover:border-purple-600 transition-all duration-300;
+}
+
+.schedule-filter.active {
+    @apply bg-purple-600 text-white border-purple-600;
+}
+
+/* Booking Form */
+.booking-form {
+    @apply bg-white p-8 rounded-2xl shadow-xl;
+}
+
+.booking-input {
+    @apply w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-purple-500 focus:border-transparent transition-all duration-300;
+}
+
+.booking-select {
+    @apply w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-purple-500 focus:border-transparent transition-all duration-300;
+}
+
+/* Progress Bar */
+.progress-bar {
+    @apply w-full bg-gray-200 rounded-full h-2;
+}
+
+.progress-fill {
+    @apply bg-gradient-to-r from-purple-500 to-blue-500 h-2 rounded-full transition-all duration-1000;
+}
+
+/* Workout Timer */
+.workout-timer {
+    @apply bg-white rounded-2xl shadow-lg p-8 text-center;
+}
+
+.timer-display {
+    @apply text-6xl font-bold text-purple-600 mb-4;
+}
+
+.timer-controls {
+    @apply flex justify-center space-x-4;
+}
+
+.timer-btn {
+    @apply px-6 py-3 rounded-lg font-semibold transition-all duration-300;
+}
+
+.timer-btn.start {
+    @apply bg-green-500 text-white hover:bg-green-600;
+}
+
+.timer-btn.pause {
+    @apply bg-yellow-500 text-white hover:bg-yellow-600;
+}
+
+.timer-btn.reset {
+    @apply bg-red-500 text-white hover:bg-red-600;
+}
+
+/* Equipment */
+.equipment-item {
+    @apply bg-white rounded-xl shadow-lg p-6 transform hover:-translate-y-1 transition-all duration-300;
+}
+
+.equipment-icon {
+    @apply w-16 h-16 bg-purple-100 rounded-xl flex items-center justify-center text-purple-600 mb-4;
+}
+
+/* Nutrition */
+.nutrition-card {
+    @apply bg-white rounded-xl shadow-lg p-6 transform hover:-translate-y-1 transition-all duration-300;
+}
+
+.nutrition-icon {
+    @apply w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center text-green-600 mb-4;
+}
+
+/* Gallery */
+.gallery-item {
+    @apply relative overflow-hidden rounded-xl transform hover:scale-105 transition-all duration-300;
+}
+
+.gallery-overlay {
+    @apply absolute inset-0 bg-black bg-opacity-0 flex items-center justify-center transition-all duration-300;
+}
+
+.gallery-item:hover .gallery-overlay {
+    @apply bg-opacity-70;
+}
+
+.gallery-icon {
+    @apply text-white text-3xl opacity-0 transform scale-0 transition-all duration-300;
+}
+
+.gallery-item:hover .gallery-icon {
+    @apply opacity-100 scale-100;
+}
+
+/* Contact Info */
+.contact-info {
+    @apply flex items-center space-x-4 p-4 bg-gray-50 rounded-lg;
+}
+
+.contact-icon {
+    @apply w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center text-purple-600;
+}
+
+/* Social Links */
+.social-link {
+    @apply w-12 h-12 bg-purple-100 rounded-xl flex items-center justify-center text-purple-600 hover:bg-purple-600 hover:text-white transition-all duration-300;
+}

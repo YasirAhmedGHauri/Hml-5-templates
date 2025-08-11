@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechFlow - Revolutionizing Digital Innovation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-gray-50 font-['Inter']">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-md border-b border-gray-200/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0">
+                    <h1 class="text-2xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+                        TechFlow
+                    </h1>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#home" class="nav-link">Home</a>
+                        <a href="#features" class="nav-link">Features</a>
+                        <a href="#demo" class="nav-link">Demo</a>
+                        <a href="#pricing" class="nav-link">Pricing</a>
+                        <a href="#team" class="nav-link">Team</a>
+                        <a href="#contact" class="nav-link">Contact</a>
+                    </div>
+                </div>
+                
+                <!-- CTA Button -->
+                <div class="hidden md:block">
+                    <a href="#pricing" class="btn-primary">
+                        <i class="fas fa-rocket mr-2"></i>
+                        Get Started
+                    </a>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button class="mobile-menu-btn">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Navigation -->
+        <div class="mobile-menu hidden md:hidden bg-white border-t border-gray-200">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#home" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Home</a>
+                <a href="#features" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Features</a>
+                <a href="#demo" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Demo</a>
+                <a href="#pricing" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Pricing</a>
+                <a href="#team" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Team</a>
+                <a href="#contact" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Contact</a>
+                <a href="#pricing" class="block px-3 py-2 bg-blue-600 text-white rounded-md">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center relative overflow-hidden hero-bg text-white">
+        <div class="hero-content max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="text-center lg:text-left">
+                    <div class="mb-8">
+                        <span class="inline-block px-4 py-2 bg-white/20 backdrop-blur-sm text-white rounded-full text-sm font-medium mb-4 animate-fade-in">
+                            <i class="fas fa-star mr-2"></i>
+                            Next-Generation Innovation
+                        </span>
+                    </div>
+                    <h1 class="text-5xl md:text-7xl font-bold mb-6">
+                        Transform Your
+                        <span class="bg-gradient-to-r from-yellow-400 to-orange-400 bg-clip-text text-transparent">
+                            Digital Future
+                        </span>
+                    </h1>
+                    <p class="text-xl md:text-2xl mb-8 max-w-2xl mx-auto lg:mx-0 leading-relaxed opacity-90">
+                        TechFlow revolutionizes how businesses approach digital transformation. 
+                        Our cutting-edge platform empowers teams to innovate faster and scale smarter.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mb-12">
+                        <a href="#demo" class="btn-primary bg-white text-blue-600 hover:bg-gray-100">
+                            <i class="fas fa-play mr-2"></i>
+                            Watch Demo
+                        </a>
+                        <a href="#pricing" class="btn-secondary border-white text-white hover:bg-white hover:text-blue-600">
+                            <i class="fas fa-rocket mr-2"></i>
+                            Start Free Trial
+                        </a>
+                    </div>
+                    
+                    <!-- Social Proof -->
+                    <div class="flex items-center justify-center lg:justify-start space-x-6 text-sm opacity-75">
+                        <div class="flex items-center">
+                            <i class="fas fa-users mr-2"></i>
+                            <span>10,000+ Users</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-star mr-2"></i>
+                            <span>4.9/5 Rating</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-shield-alt mr-2"></i>
+                            <span>99.9% Uptime</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <div class="product-demo">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=600&fit=crop" 
+                             alt="TechFlow Platform" class="demo-screen w-full h-auto rounded-2xl shadow-2xl">
+                    </div>
+                    <div class="absolute -top-4 -right-4 w-24 h-24 bg-yellow-400 rounded-full flex items-center justify-center animate-pulse">
+                        <span class="text-blue-600 font-bold text-sm">NEW</span>
+                    </div>
+                    <div class="absolute -bottom-4 -left-4 w-20 h-20 bg-purple-400 rounded-full flex items-center justify-center animate-float">
+                        <i class="fas fa-bolt text-white text-xl"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                    Powerful Features
+                </h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-blue-600 to-purple-600 mx-auto mb-6"></div>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Everything you need to accelerate your digital transformation and stay ahead of the competition.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">AI-Powered Analytics</h3>
+                    <p class="text-gray-600 mb-6">
+                        Advanced machine learning algorithms provide deep insights and predictive analytics to drive better decisions.
+                    </p>
+                    <ul class="text-sm text-gray-500 space-y-2">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Real-time Data Processing</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Predictive Insights</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Custom Dashboards</li>
+                    </ul>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-cloud text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Cloud-Native Architecture</h3>
+                    <p class="text-gray-600 mb-6">
+                        Built for the cloud from the ground up, ensuring scalability, reliability, and seamless integration.
+                    </p>
+                    <ul class="text-sm text-gray-500 space-y-2">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Auto-scaling</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Global CDN</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>99.9% Uptime</li>
+                    </ul>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Enterprise Security</h3>
+                    <p class="text-gray-600 mb-6">
+                        Bank-level security with end-to-end encryption, compliance certifications, and advanced threat protection.
+                    </p>
+                    <ul class="text-sm text-gray-500 space-y-2">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>End-to-end Encryption</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>GDPR Compliant</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>24/7 Monitoring</li>
+                    </ul>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Mobile-First Design</h3>
+                    <p class="text-gray-600 mb-6">
+                        Responsive design that works seamlessly across all devices, from smartphones to desktops.
+                    </p>
+                    <ul class="text-sm text-gray-500 space-y-2">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Native Mobile Apps</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Offline Capability</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Touch Optimized</li>
+                    </ul>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-plug text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">API-First Platform</h3>
+                    <p class="text-gray-600 mb-6">
+                        Comprehensive APIs and webhooks for seamless integration with your existing tools and workflows.
+                    </p>
+                    <ul class="text-sm text-gray-500 space-y-2">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>RESTful APIs</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Webhook Support</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>SDK Libraries</li>
+                    </ul>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">24/7 Support</h3>
+                    <p class="text-gray-600 mb-6">
+                        Round-the-clock customer support with dedicated success managers and comprehensive documentation.
+                    </p>
+                    <ul class="text-sm text-gray-500 space-y-2">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Live Chat Support</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Video Tutorials</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Dedicated Manager</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Demo Section -->
+    <section id="demo" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                    See It In Action
+                </h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-blue-600 to-purple-600 mx-auto mb-6"></div>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Explore our platform's key features and see how TechFlow can transform your business.
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <div class="space-y-6">
+                        <div class="demo-btn bg-blue-600 text-white p-4 rounded-xl cursor-pointer transition-all duration-300">
+                            <div class="flex items-center justify-between">
+                                <div>
+                                    <h3 class="font-semibold">Dashboard Overview</h3>
+                                    <p class="text-sm opacity-90">Real-time analytics and insights</p>
+                                </div>
+                                <i class="fas fa-chart-line text-xl"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="demo-btn bg-gray-100 text-gray-700 p-4 rounded-xl cursor-pointer transition-all duration-300">
+                            <div class="flex items-center justify-between">
+                                <div>
+                                    <h3 class="font-semibold">AI Analytics</h3>
+                                    <p class="text-sm opacity-90">Machine learning insights</p>
+                                </div>
+                                <i class="fas fa-brain text-xl"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="demo-btn bg-gray-100 text-gray-700 p-4 rounded-xl cursor-pointer transition-all duration-300">
+                            <div class="flex items-center justify-between">
+                                <div>
+                                    <h3 class="font-semibold">Team Collaboration</h3>
+                                    <p class="text-sm opacity-90">Real-time team features</p>
+                                </div>
+                                <i class="fas fa-users text-xl"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="demo-btn bg-gray-100 text-gray-700 p-4 rounded-xl cursor-pointer transition-all duration-300">
+                            <div class="flex items-center justify-between">
+                                <div>
+                                    <h3 class="font-semibold">Mobile App</h3>
+                                    <p class="text-sm opacity-90">iOS and Android apps</p>
+                                </div>
+                                <i class="fas fa-mobile-alt text-xl"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <div class="dashboard-preview">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop" 
+                             alt="Dashboard Demo" class="demo-screen w-full h-auto rounded-2xl shadow-2xl">
+                    </div>
+                    <div class="absolute -top-4 -right-4 w-20 h-20 bg-green-400 rounded-full flex items-center justify-center animate-pulse">
+                        <i class="fas fa-play text-white text-xl"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="10000">0</div>
+                    <div class="stat-label">Active Users</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="500">0</div>
+                    <div class="stat-label">Enterprise Clients</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="99">0</div>
+                    <div class="stat-label">% Uptime</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="50">0</div>
+                    <div class="stat-label">Countries</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                    Simple, Transparent Pricing
+                </h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-blue-600 to-purple-600 mx-auto mb-6"></div>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Choose the plan that's right for your business. All plans include our core features.
+                </p>
+                
+                <!-- Pricing Toggle -->
+                <div class="flex items-center justify-center mt-8 space-x-4">
+                    <span class="text-gray-600">Monthly</span>
+                    <label class="toggle-switch">
+                        <input type="checkbox" id="pricing-toggle">
+                        <span class="toggle-slider"></span>
+                    </label>
+                    <span class="text-gray-600">Yearly <span class="text-green-500">(Save 20%)</span></span>
+                </div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="pricing-card">
+                    <div class="text-center">
+                        <h3 class="text-2xl font-bold mb-4">Starter</h3>
+                        <div class="mb-6">
+                            <span class="text-4xl font-bold price-monthly">$29</span>
+                            <span class="text-4xl font-bold price-yearly hidden">$23</span>
+                            <span class="text-gray-600 label-monthly">/month</span>
+                            <span class="text-gray-600 label-yearly hidden">/month</span>
+                        </div>
+                        <p class="text-gray-600 mb-8">Perfect for small teams and startups</p>
+                        
+                        <ul class="space-y-3 mb-8 text-left">
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                Up to 10 users
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                Basic analytics
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                Email support
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                5GB storage
+                            </li>
+                        </ul>
+                        
+                        <a href="#contact" class="btn-outline w-full">
+                            Get Started
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="pricing-card featured">
+                    <div class="text-center">
+                        <h3 class="text-2xl font-bold mb-4">Professional</h3>
+                        <div class="mb-6">
+                            <span class="text-4xl font-bold price-monthly">$99</span>
+                            <span class="text-4xl font-bold price-yearly hidden">$79</span>
+                            <span class="text-gray-600 label-monthly">/month</span>
+                            <span class="text-gray-600 label-yearly hidden">/month</span>
+                        </div>
+                        <p class="text-gray-600 mb-8">Ideal for growing businesses</p>
+                        
+                        <ul class="space-y-3 mb-8 text-left">
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                Up to 100 users
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                Advanced analytics
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                Priority support
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                100GB storage
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                API access
+                            </li>
+                        </ul>
+                        
+                        <a href="#contact" class="btn-primary w-full">
+                            Start Free Trial
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="pricing-card">
+                    <div class="text-center">
+                        <h3 class="text-2xl font-bold mb-4">Enterprise</h3>
+                        <div class="mb-6">
+                            <span class="text-4xl font-bold">Custom</span>
+                        </div>
+                        <p class="text-gray-600 mb-8">For large organizations</p>
+                        
+                        <ul class="space-y-3 mb-8 text-left">
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                Unlimited users
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                Custom analytics
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                24/7 phone support
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                Unlimited storage
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                Custom integrations
+                            </li>
+                        </ul>
+                        
+                        <a href="#contact" class="btn-outline w-full">
+                            Contact Sales
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                    What Our Customers Say
+                </h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-blue-600 to-purple-600 mx-auto mb-6"></div>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Join thousands of satisfied customers who trust TechFlow for their digital transformation.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="testimonial-card">
+                    <div class="flex items-center mb-6">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=64&h=64&fit=crop&crop=face" 
+                             alt="John Smith" class="testimonial-avatar">
+                        <div class="ml-4">
+                            <h4 class="font-semibold">John Smith</h4>
+                            <p class="text-gray-600 text-sm">CEO, TechCorp</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">
+                        "TechFlow has completely transformed how we approach digital innovation. The AI-powered insights have helped us make better decisions and scale faster than ever before."
+                    </p>
+                    <div class="flex text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="flex items-center mb-6">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=64&h=64&fit=crop&crop=face" 
+                             alt="Sarah Johnson" class="testimonial-avatar">
+                        <div class="ml-4">
+                            <h4 class="font-semibold">Sarah Johnson</h4>
+                            <p class="text-gray-600 text-sm">CTO, InnovateLab</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">
+                        "The platform's scalability and security features are unmatched. We've been able to grow our user base by 300% without any performance issues."
+                    </p>
+                    <div class="flex text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="flex items-center mb-6">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=64&h=64&fit=crop&crop=face" 
+                             alt="Mike Chen" class="testimonial-avatar">
+                        <div class="ml-4">
+                            <h4 class="font-semibold">Mike Chen</h4>
+                            <p class="text-gray-600 text-sm">Founder, StartupXYZ</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">
+                        "As a startup, we needed a solution that could grow with us. TechFlow's flexible pricing and powerful features have been perfect for our journey."
+                    </p>
+                    <div class="flex text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                    Meet Our Team
+                </h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-blue-600 to-purple-600 mx-auto mb-6"></div>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    The brilliant minds behind TechFlow, dedicated to revolutionizing digital innovation.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="team-card">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=96&h=96&fit=crop&crop=face" 
+                         alt="David Wilson" class="team-avatar">
+                    <h3 class="text-xl font-bold mb-2">David Wilson</h3>
+                    <p class="text-gray-600 mb-4">CEO & Founder</p>
+                    <div class="flex justify-center space-x-3">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="team-card">
+                    <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=96&h=96&fit=crop&crop=face" 
+                         alt="Emily Rodriguez" class="team-avatar">
+                    <h3 class="text-xl font-bold mb-2">Emily Rodriguez</h3>
+                    <p class="text-gray-600 mb-4">CTO</p>
+                    <div class="flex justify-center space-x-3">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="team-card">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=96&h=96&fit=crop&crop=face" 
+                         alt="Alex Thompson" class="team-avatar">
+                    <h3 class="text-xl font-bold mb-2">Alex Thompson</h3>
+                    <p class="text-gray-600 mb-4">Head of Product</p>
+                    <div class="flex justify-center space-x-3">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="team-card">
+                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=96&h=96&fit=crop&crop=face" 
+                         alt="Lisa Park" class="team-avatar">
+                    <h3 class="text-xl font-bold mb-2">Lisa Park</h3>
+                    <p class="text-gray-600 mb-4">Head of Design</p>
+                    <div class="flex justify-center space-x-3">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-dribbble"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                    Get In Touch
+                </h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-blue-600 to-purple-600 mx-auto mb-6"></div>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Ready to transform your business? Let's discuss how TechFlow can help you achieve your goals.
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-2xl font-bold mb-6">Send us a Message</h3>
+                    <form id="contact-form">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label class="form-label">Name *</label>
+                                <input type="text" name="name" class="form-input" required>
+                            </div>
+                            <div>
+                                <label class="form-label">Email *</label>
+                                <input type="email" name="email" class="form-input" required>
+                            </div>
+                        </div>
+                        <div class="mb-6">
+                            <label class="form-label">Company</label>
+                            <input type="text" name="company" class="form-input">
+                        </div>
+                        <div class="mb-6">
+                            <label class="form-label">Message *</label>
+                            <textarea name="message" rows="4" class="form-textarea" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary w-full">
+                            <i class="fas fa-paper-plane mr-2"></i>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+                
+                <div>
+                    <h3 class="text-2xl font-bold mb-6">Contact Information</h3>
+                    <div class="space-y-6">
+                        <div class="contact-info">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold">Address</h4>
+                                <p class="text-gray-600">123 Innovation Street<br>Tech Valley, CA 94000</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold">Phone</h4>
+                                <p class="text-gray-600">+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold">Email</h4>
+                                <p class="text-gray-600">hello@techflow.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold">Business Hours</h4>
+                                <p class="text-gray-600">Mon - Fri: 9:00 AM - 6:00 PM<br>Sat - Sun: Closed</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-2xl font-bold bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent mb-4">
+                        TechFlow
+                    </h3>
+                    <p class="text-gray-400 mb-4">
+                        Revolutionizing digital innovation with cutting-edge technology and AI-powered solutions.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Product</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#features" class="text-gray-400 hover:text-white transition-colors">Features</a></li>
+                        <li><a href="#pricing" class="text-gray-400 hover:text-white transition-colors">Pricing</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">API</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Documentation</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#team" class="text-gray-400 hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Careers</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Blog</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Press</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Support</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Help Center</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Contact Us</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Status</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Security</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center">
+                <p class="text-gray-400">
+                    © 2024 TechFlow. All rights reserved. | Designed by Yasir Ahmed Ghauri
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

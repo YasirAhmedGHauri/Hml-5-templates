@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitLife Gym - Transform Your Life</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-gray-50 font-['Poppins']">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-md border-b border-gray-200/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0">
+                    <h1 class="text-2xl font-bold bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent">
+                        FitLife Gym
+                    </h1>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#home" class="nav-link">Home</a>
+                        <a href="#classes" class="nav-link">Classes</a>
+                        <a href="#trainers" class="nav-link">Trainers</a>
+                        <a href="#schedule" class="nav-link">Schedule</a>
+                        <a href="#pricing" class="nav-link">Pricing</a>
+                        <a href="#contact" class="nav-link">Contact</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button class="mobile-menu-btn">
+                        <i class="fas fa-bars text-gray-700"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center relative overflow-hidden hero-bg text-white">
+        <div class="absolute inset-0 bg-black bg-opacity-30"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <div class="mb-8">
+                    <span class="inline-block px-6 py-3 bg-white/20 backdrop-blur-sm text-white rounded-full text-lg font-medium mb-6 animate-pulse">
+                        <i class="fas fa-fire mr-2"></i>
+                        Transform Your Life Today
+                    </span>
+                </div>
+                <h1 class="text-5xl md:text-7xl font-bold mb-6">
+                    Get Stronger,
+                    <span class="bg-gradient-to-r from-yellow-400 to-orange-400 bg-clip-text text-transparent">
+                        Get Fitter
+                    </span>
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto leading-relaxed opacity-90">
+                    Join our community of fitness enthusiasts and achieve your health goals with our expert trainers and state-of-the-art facilities.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-6 justify-center mb-12">
+                    <a href="#classes" class="btn-primary bg-white text-purple-600 hover:bg-gray-100">
+                        <i class="fas fa-dumbbell mr-2"></i>
+                        Start Training
+                    </a>
+                    <a href="#schedule" class="btn-secondary border-white text-white hover:bg-white hover:text-purple-600">
+                        <i class="fas fa-calendar mr-2"></i>
+                        View Schedule
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Stats -->
+            <div class="grid grid-cols-3 gap-8 max-w-2xl mx-auto">
+                <div class="text-center">
+                    <div class="text-3xl font-bold mb-2">500+</div>
+                    <div class="text-sm opacity-75">Active Members</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold mb-2">50+</div>
+                    <div class="text-sm opacity-75">Expert Trainers</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold mb-2">100+</div>
+                    <div class="text-sm opacity-75">Weekly Classes</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Classes Section -->
+    <section id="classes" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                    Our Fitness Classes
+                </h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-purple-600 to-blue-600 mx-auto mb-6"></div>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Choose from our wide variety of classes designed to help you achieve your fitness goals.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="class-card">
+                    <div class="class-image">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=300&fit=crop" 
+                             alt="Yoga Class" class="w-full h-64 object-cover">
+                        <div class="class-overlay">
+                            <div class="class-details">
+                                <a href="#" class="btn-primary">Join Class</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3 text-gray-800">Yoga & Meditation</h3>
+                        <p class="text-gray-600 mb-4">Improve flexibility, strength, and mental clarity with our expert-led yoga sessions.</p>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center text-sm text-gray-500">
+                                <i class="fas fa-clock mr-1"></i>
+                                <span>60 min</span>
+                            </div>
+                            <div class="flex items-center text-sm text-gray-500">
+                                <i class="fas fa-user mr-1"></i>
+                                <span>Beginner</span>
+                            </div>
+                        </div>
+                        <button onclick="bookClass(1)" class="btn-primary w-full">
+                            <i class="fas fa-calendar-plus mr-2"></i>
+                            Book Now
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="class-card">
+                    <div class="class-image">
+                        <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=400&h=300&fit=crop" 
+                             alt="HIIT Class" class="w-full h-64 object-cover">
+                        <div class="class-overlay">
+                            <div class="class-details">
+                                <a href="#" class="btn-primary">Join Class</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3 text-gray-800">HIIT Training</h3>
+                        <p class="text-gray-600 mb-4">High-intensity interval training to burn calories and build endurance.</p>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center text-sm text-gray-500">
+                                <i class="fas fa-clock mr-1"></i>
+                                <span>45 min</span>
+                            </div>
+                            <div class="flex items-center text-sm text-gray-500">
+                                <i class="fas fa-user mr-1"></i>
+                                <span>Advanced</span>
+                            </div>
+                        </div>
+                        <button onclick="bookClass(2)" class="btn-primary w-full">
+                            <i class="fas fa-calendar-plus mr-2"></i>
+                            Book Now
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="class-card">
+                    <div class="class-image">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=300&fit=crop" 
+                             alt="Strength Training" class="w-full h-64 object-cover">
+                        <div class="class-overlay">
+                            <div class="class-details">
+                                <a href="#" class="btn-primary">Join Class</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3 text-gray-800">Strength Training</h3>
+                        <p class="text-gray-600 mb-4">Build muscle and increase strength with our comprehensive weight training program.</p>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center text-sm text-gray-500">
+                                <i class="fas fa-clock mr-1"></i>
+                                <span>75 min</span>
+                            </div>
+                            <div class="flex items-center text-sm text-gray-500">
+                                <i class="fas fa-user mr-1"></i>
+                                <span>Intermediate</span>
+                            </div>
+                        </div>
+                        <button onclick="bookClass(3)" class="btn-primary w-full">
+                            <i class="fas fa-calendar-plus mr-2"></i>
+                            Book Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trainers Section -->
+    <section id="trainers" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                    Meet Our Expert Trainers
+                </h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-purple-600 to-blue-600 mx-auto mb-6"></div>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Our certified trainers are here to guide you on your fitness journey and help you achieve your goals.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="trainer-card">
+                    <div class="trainer-image">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=300&h=400&fit=crop" 
+                             alt="Trainer" class="w-full h-80 object-cover">
+                        <div class="trainer-overlay">
+                            <div class="trainer-social">
+                                <a href="#" class="trainer-social-link">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="#" class="trainer-social-link">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="#" class="trainer-social-link">
+                                    <i class="fas fa-envelope"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Sarah Johnson</h3>
+                        <p class="text-purple-600 mb-3">Yoga & Pilates Specialist</p>
+                        <p class="text-gray-600 text-sm mb-4">Certified yoga instructor with 8+ years of experience in mindfulness and flexibility training.</p>
+                        <button onclick="contactTrainer(1)" class="btn-outline w-full">
+                            <i class="fas fa-phone mr-2"></i>
+                            Contact Sarah
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="trainer-card">
+                    <div class="trainer-image">
+                        <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=300&h=400&fit=crop" 
+                             alt="Trainer" class="w-full h-80 object-cover">
+                        <div class="trainer-overlay">
+                            <div class="trainer-social">
+                                <a href="#" class="trainer-social-link">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="#" class="trainer-social-link">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="#" class="trainer-social-link">
+                                    <i class="fas fa-envelope"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Mike Davis</h3>
+                        <p class="text-purple-600 mb-3">HIIT & Cardio Expert</p>
+                        <p class="text-gray-600 text-sm mb-4">Former athlete specializing in high-intensity training and endurance building.</p>
+                        <button onclick="contactTrainer(2)" class="btn-outline w-full">
+                            <i class="fas fa-phone mr-2"></i>
+                            Contact Mike
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="trainer-card">
+                    <div class="trainer-image">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=300&h=400&fit=crop" 
+                             alt="Trainer" class="w-full h-80 object-cover">
+                        <div class="trainer-overlay">
+                            <div class="trainer-social">
+                                <a href="#" class="trainer-social-link">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="#" class="trainer-social-link">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="#" class="trainer-social-link">
+                                    <i class="fas fa-envelope"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Emma Wilson</h3>
+                        <p class="text-purple-600 mb-3">Strength & Conditioning</p>
+                        <p class="text-gray-600 text-sm mb-4">Certified personal trainer focused on strength building and muscle development.</p>
+                        <button onclick="contactTrainer(3)" class="btn-outline w-full">
+                            <i class="fas fa-phone mr-2"></i>
+                            Contact Emma
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="trainer-card">
+                    <div class="trainer-image">
+                        <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=300&h=400&fit=crop" 
+                             alt="Trainer" class="w-full h-80 object-cover">
+                        <div class="trainer-overlay">
+                            <div class="trainer-social">
+                                <a href="#" class="trainer-social-link">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="#" class="trainer-social-link">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="#" class="trainer-social-link">
+                                    <i class="fas fa-envelope"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Alex Chen</h3>
+                        <p class="text-purple-600 mb-3">Nutrition & Wellness Coach</p>
+                        <p class="text-gray-600 text-sm mb-4">Holistic health expert helping clients achieve optimal nutrition and wellness.</p>
+                        <button onclick="contactTrainer(4)" class="btn-outline w-full">
+                            <i class="fas fa-phone mr-2"></i>
+                            Contact Alex
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section id="schedule" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                    Weekly Class Schedule
+                </h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-purple-600 to-blue-600 mx-auto mb-6"></div>
+                
+                <!-- Schedule Filters -->
+                <div class="flex flex-wrap justify-center gap-4 mb-8">
+                    <button class="schedule-filter active" data-filter="all">All Classes</button>
+                    <button class="schedule-filter" data-filter="yoga">Yoga</button>
+                    <button class="schedule-filter" data-filter="hiit">HIIT</button>
+                    <button class="schedule-filter" data-filter="strength">Strength</button>
+                    <button class="schedule-filter" data-filter="cardio">Cardio</button>
+                </div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-2xl font-bold mb-6 text-gray-800">Monday - Wednesday</h3>
+                    <div class="space-y-4">
+                        <div class="schedule-item" data-class-type="yoga">
+                            <div class="schedule-time">06:00 AM</div>
+                            <div class="schedule-title">Morning Yoga</div>
+                            <div class="schedule-trainer">with Sarah Johnson</div>
+                            <div class="schedule-description">Start your day with energizing yoga flow</div>
+                        </div>
+                        
+                        <div class="schedule-item" data-class-type="hiit">
+                            <div class="schedule-time">07:30 AM</div>
+                            <div class="schedule-title">HIIT Cardio</div>
+                            <div class="schedule-trainer">with Mike Davis</div>
+                            <div class="schedule-description">High-intensity interval training</div>
+                        </div>
+                        
+                        <div class="schedule-item" data-class-type="strength">
+                            <div class="schedule-time">06:00 PM</div>
+                            <div class="schedule-title">Strength Training</div>
+                            <div class="schedule-trainer">with Emma Wilson</div>
+                            <div class="schedule-description">Build muscle and increase strength</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-2xl font-bold mb-6 text-gray-800">Thursday - Sunday</h3>
+                    <div class="space-y-4">
+                        <div class="schedule-item" data-class-type="cardio">
+                            <div class="schedule-time">06:00 AM</div>
+                            <div class="schedule-title">Cardio Blast</div>
+                            <div class="schedule-trainer">with Mike Davis</div>
+                            <div class="schedule-description">High-energy cardio workout</div>
+                        </div>
+                        
+                        <div class="schedule-item" data-class-type="yoga">
+                            <div class="schedule-time">07:30 AM</div>
+                            <div class="schedule-title">Power Yoga</div>
+                            <div class="schedule-trainer">with Sarah Johnson</div>
+                            <div class="schedule-description">Dynamic yoga for strength and flexibility</div>
+                        </div>
+                        
+                        <div class="schedule-item" data-class-type="strength">
+                            <div class="schedule-time">06:00 PM</div>
+                            <div class="schedule-title">Functional Training</div>
+                            <div class="schedule-trainer">with Emma Wilson</div>
+                            <div class="schedule-description">Real-world movement patterns</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                    Choose Your Plan
+                </h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-purple-600 to-blue-600 mx-auto mb-6"></div>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Flexible membership options to fit your lifestyle and fitness goals.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="pricing-card">
+                    <h3 class="text-2xl font-bold mb-4 text-gray-800">Basic</h3>
+                    <div class="pricing-price">$29<span class="text-lg">/month</span></div>
+                    <div class="pricing-features">
+                        <div class="pricing-feature">
+                            <i class="fas fa-check"></i>
+                            <span>Access to gym equipment</span>
+                        </div>
+                        <div class="pricing-feature">
+                            <i class="fas fa-check"></i>
+                            <span>5 group classes per month</span>
+                        </div>
+                        <div class="pricing-feature">
+                            <i class="fas fa-check"></i>
+                            <span>Locker room access</span>
+                        </div>
+                        <div class="pricing-feature">
+                            <i class="fas fa-check"></i>
+                            <span>Free parking</span>
+                        </div>
+                    </div>
+                    <button class="btn-outline w-full">Choose Plan</button>
+                </div>
+                
+                <div class="pricing-card featured">
+                    <h3 class="text-2xl font-bold mb-4 text-gray-800">Premium</h3>
+                    <div class="pricing-price">$59<span class="text-lg">/month</span></div>
+                    <div class="pricing-features">
+                        <div class="pricing-feature">
+                            <i class="fas fa-check"></i>
+                            <span>Unlimited group classes</span>
+                        </div>
+                        <div class="pricing-feature">
+                            <i class="fas fa-check"></i>
+                            <span>Personal training session</span>
+                        </div>
+                        <div class="pricing-feature">
+                            <i class="fas fa-check"></i>
+                            <span>Nutrition consultation</span>
+                        </div>
+                        <div class="pricing-feature">
+                            <i class="fas fa-check"></i>
+                            <span>Guest passes</span>
+                        </div>
+                    </div>
+                    <button class="btn-primary w-full">Choose Plan</button>
+                </div>
+                
+                <div class="pricing-card">
+                    <h3 class="text-2xl font-bold mb-4 text-gray-800">Elite</h3>
+                    <div class="pricing-price">$99<span class="text-lg">/month</span></div>
+                    <div class="pricing-features">
+                        <div class="pricing-feature">
+                            <i class="fas fa-check"></i>
+                            <span>Everything in Premium</span>
+                        </div>
+                        <div class="pricing-feature">
+                            <i class="fas fa-check"></i>
+                            <span>3 personal training sessions</span>
+                        </div>
+                        <div class="pricing-feature">
+                            <i class="fas fa-check"></i>
+                            <span>Recovery room access</span>
+                        </div>
+                        <div class="pricing-feature">
+                            <i class="fas fa-check"></i>
+                            <span>Priority booking</span>
+                        </div>
+                    </div>
+                    <button class="btn-outline w-full">Choose Plan</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12">
+                <div>
+                    <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                        Get Started Today
+                    </h2>
+                    <div class="w-24 h-1 bg-gradient-to-r from-purple-600 to-blue-600 mb-6"></div>
+                    <p class="text-xl text-gray-600 mb-8">
+                        Ready to transform your life? Contact us today and start your fitness journey.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="contact-info">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-gray-800">Phone</h3>
+                                <p class="text-gray-600">+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-gray-800">Email</h3>
+                                <p class="text-gray-600">info@fitlifegym.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-gray-800">Location</h3>
+                                <p class="text-gray-600">123 Fitness Street, Downtown, City, State 12345</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3 class="text-2xl font-bold mb-6">Send us a Message</h3>
+                    <form>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label class="form-label">Name *</label>
+                                <input type="text" name="name" class="form-input" required>
+                            </div>
+                            <div>
+                                <label class="form-label">Email *</label>
+                                <input type="email" name="email" class="form-input" required>
+                            </div>
+                        </div>
+                        <div class="mb-6">
+                            <label class="form-label">Phone</label>
+                            <input type="tel" name="phone" class="form-input">
+                        </div>
+                        <div class="mb-6">
+                            <label class="form-label">Message *</label>
+                            <textarea name="message" rows="4" class="form-textarea" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary w-full">
+                            <i class="fas fa-paper-plane mr-2"></i>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-2xl font-bold bg-gradient-to-r from-purple-400 to-blue-400 bg-clip-text text-transparent mb-4">
+                        FitLife Gym
+                    </h3>
+                    <p class="text-gray-400 mb-4">
+                        Transform your life with our comprehensive fitness programs and expert guidance.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-400 hover:text-white transition-colors">Home</a></li>
+                        <li><a href="#classes" class="text-gray-400 hover:text-white transition-colors">Classes</a></li>
+                        <li><a href="#trainers" class="text-gray-400 hover:text-white transition-colors">Trainers</a></li>
+                        <li><a href="#schedule" class="text-gray-400 hover:text-white transition-colors">Schedule</a></li>
+                        <li><a href="#pricing" class="text-gray-400 hover:text-white transition-colors">Pricing</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Classes</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Yoga</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">HIIT</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Strength Training</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Cardio</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Pilates</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contact Info</h4>
+                    <ul class="space-y-2">
+                        <li class="text-gray-400">+1 (555) 123-4567</li>
+                        <li class="text-gray-400">info@fitlifegym.com</li>
+                        <li class="text-gray-400">123 Fitness Street</li>
+                        <li class="text-gray-400">Gujrat, Pakistan</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center">
+                <p class="text-gray-400">
+                    © 2024 FitLife Gym. All rights reserved. | Designed by Yasir Ahmed Ghauri
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
