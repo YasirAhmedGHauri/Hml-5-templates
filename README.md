@@ -33,8 +33,8 @@ A modern one-page website template perfect for startups and small businesses.
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/html5-templates.git
-   cd html5-templates
+   git clone https://github.com/YasirAhmedGHauri/Hml-5-templates.git
+   cd Hml-5-templates
    ```
 
 2. **Choose a template**

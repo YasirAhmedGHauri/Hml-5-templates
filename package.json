@@ -12,7 +12,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/yourusername/html5-templates.git"
+    "url": "git+https://github.com/YasirAhmedGHauri/Hml-5-templates.git"
   },
   "keywords": [
     "html5",
@@ -28,9 +28,9 @@
   "author": "Your Name",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/yourusername/html5-templates/issues"
+    "url": "https://github.com/YasirAhmedGHauri/Hml-5-templates/issues"
   },
-  "homepage": "https://github.com/yourusername/html5-templates#readme",
+  "homepage": "https://github.com/YasirAhmedGHauri/Hml-5-templates#readme",
   "devDependencies": {
     "html-validate": "^8.0.0",
     "stylelint": "^15.0.0",
